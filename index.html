@@ -67,6 +67,9 @@ ul.plain li{margin:.35rem 0}
 .honor .y{color:var(--gold);font-weight:600}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
 footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.9rem}
+.hero-grid{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.photo{flex:0 0 auto;width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
+@media (max-width:700px){.hero-grid{flex-direction:column-reverse;align-items:flex-start}.photo{width:150px;height:150px}}
 @media (max-width:600px){.item{grid-template-columns:1fr;gap:.1rem}.hero{padding-top:3rem}}
 </style>
 </head>
@@ -85,7 +88,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
   </ul>
 </div></nav>
 
-<header class="hero"><div class="wrap">
+<header class="hero"><div class="wrap hero-grid"><div>
   <h1>S Aarthi</h1>
   <p class="role">PhD Scholar in Data Science and Engineering at <strong>IISER Bhopal</strong>, working on audio deepfake generation and detection and on trustworthy AI for synthetic speech.</p>
   <div class="wave" id="wave" aria-hidden="true"></div>
@@ -93,9 +96,12 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
     <a class="btn primary" href="Aarthi_Resume.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 0h5.5L14 4.5V14a2 2 0 01-2 2H4a2 2 0 01-2-2V2a2 2 0 012-2zm5 1v4h4zM5 8v1h6V8zm0 2.5v1h6v-1z"/></svg>View CV</a>
     <a class="btn" href="mailto:saarthi24@iiserb.ac.in"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v.5L8 9 0 4.5zm0 1.7V12a2 2 0 002 2h12a2 2 0 002-2V5.7L8 10.3z"/></svg>Email</a>
     <a class="btn" href="https://github.com/saarthi25" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
+    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar-221777289" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
   </div>
-</div></header>
+</div>
+  <img class="photo" src="S_Aarthi_2411003.jpg" alt="Portrait of S Aarthi" width="200" height="200" onerror="this.remove()">
+</div>
+</header>
 
 <main class="wrap">
 
@@ -112,7 +118,6 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
 <section id="publications">
   <h2>📚 Publications</h2>
 
-  <h3>2026</h3>
   <div class="pub"><div class="t">Does Reality Matter? A Reality-Aware Audio SceneFake Dataset</div><div class="a">J. Sinha, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 IEEE IJCB 2026, Rome, Italy</span></div>
   <div class="pub"><div class="t">Tap, Scan, Exploit: The Hidden Vulnerabilities of Everyday QR Codes</div><div class="a">A. Kumar, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 CVPR 2026, Findings Track</span></div>
   <div class="pub"><div class="t">The Explainability Paradox: How Audio Language Models Detect Content, Not Deepfakes</div><div class="a"><span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 AAAI 2026 Workshop, Empowering Global South AI</span></div>
@@ -120,7 +125,6 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
   <div class="pub"><div class="t">Rethinking Synthetic Mixing for Real-World Scenefake Detection</div><div class="a">J. Sinha, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 NeurIPS 2026 WiML Workshop</span></div>
   <div class="pub"><div class="t">Observation-Guided Training for Occupational Lung Disease Classification</div><div class="a">Nandhana K S, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 NeurIPS 2026 WiML Workshop</span></div>
 
-  <h3>2025 and earlier</h3>
   <div class="pub"><div class="t">Unmasking the Audio Illusion: A Survey on Spoofing and Deepfake Detection</div><div class="a"><span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 IEEE IJCB 2025, Osaka, Japan</span></div>
   <div class="pub"><div class="t">Family Resemblance or Fraud? Face Morphing Attacks on Kinship Verification</div><div class="a">G. S. Yeole, <span class="me">S Aarthi</span>, S. Srivastav, A. Agarwal</div><span class="venue">📄 IEEE FG 2025, pp. 1–6</span></div>
   <div class="pub"><div class="t">An Intelligent Model for Post COVID Hearing Loss</div><div class="a">R. C. Poonia, <span class="me">S Aarthi</span>, D. Samanta</div><span class="venue">📄 ISDA 2023, Springer, pp. 39–46</span></div>
@@ -189,7 +193,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
   <div class="links">
     <a class="btn primary" href="mailto:saarthi24@iiserb.ac.in"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v.5L8 9 0 4.5zm0 1.7V12a2 2 0 002 2h12a2 2 0 002-2V5.7L8 10.3z"/></svg>saarthi24@iiserb.ac.in</a>
     <a class="btn" href="https://github.com/saarthi25" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>github.com/saarthi25</a>
-    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
+    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar-221777289" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
   </div>
 </section>
 
