@@ -1,96 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="S Aarthi - Personal Portfolio Website" />
-  <title>S Aarthi | Portfolio</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f4f4;
-      color: #333;
-    }
-    header {
-      background-color: #222;
-      color: #fff;
-      padding: 2rem 1rem;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-    header p {
-      font-size: 1.2rem;
-      margin-top: 0.5rem;
-    }
-    main {
-      padding: 2rem 1rem;
-      max-width: 800px;
-      margin: auto;
-    }
-    section {
-      margin-bottom: 2rem;
-    }
-    h2 {
-      color: #444;
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background-color: #222;
-      color: white;
-    }
-    a {
-      color: #0077cc;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S Aarthi | PhD Scholar, Audio Deepfake Detection &amp; Trustworthy AI</title>
+<meta name="description" content="S Aarthi is a PhD scholar at IISER Bhopal working on audio deepfake generation and detection, multilingual hate speech, and trustworthy AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#16213a;--muted:#5a6479;--line:#dfe3ea;--accent:#2f4bb0;--accent-soft:#e8ecfa;--gold:#b7893a}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1524;--surface:#172036;--ink:#e8ecf5;--muted:#9aa5bd;--line:#2a3550;--accent:#8fa5ff;--accent-soft:#1f2b4d;--gold:#d9ad5f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Public Sans','Segoe UI',Tahoma,sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
+nav b{font-family:'Newsreader',Georgia,serif;font-size:1.15rem;font-weight:600}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;overflow-x:auto;font-size:.92rem}
+nav ul a{color:var(--muted);white-space:nowrap}
+nav ul a:hover{color:var(--ink);text-decoration:none}
+.hero{padding:4.5rem 0 3rem;position:relative;overflow:hidden}
+.hero h1{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.05;margin:0 0 .6rem;letter-spacing:-.01em}
+.hero .role{font-size:1.2rem;color:var(--muted);margin:0 0 1.2rem;max-width:34em}
+.hero .role strong{color:var(--ink);font-weight:600}
+.wave{display:flex;align-items:center;gap:3px;height:56px;margin:1.6rem 0 1.4rem;max-width:520px}
+.wave i{flex:1;background:var(--accent);opacity:.55;border-radius:2px;min-width:2px}
+.ico{width:1.05em;height:1.05em;fill:currentColor;vertical-align:-.15em;margin-right:.45rem}
+.thesis{background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:6px;padding:1rem 1.2rem;margin:1.2rem 0;max-width:68ch}
+.thesis small{display:block;color:var(--muted);font-weight:600;margin-bottom:.2rem}
+.thesis b{font-family:'Newsreader',Georgia,serif;font-size:1.2rem;font-weight:500;line-height:1.35}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-block;padding:.55rem 1.05rem;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:500;font-size:.95rem}
+.btn:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{color:#fff;filter:brightness(1.1)}
+@media (prefers-color-scheme:dark){.btn.primary{color:#0f1524}.btn.primary:hover{color:#0f1524}}
+section{padding:2.6rem 0;border-top:1px solid var(--line)}
+h2{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:1.85rem;margin:0 0 1.2rem}
+h3{font-size:1rem;margin:1.6rem 0 .5rem;color:var(--muted);font-weight:600}
+p{margin:0 0 1rem;max-width:68ch}
+.interests{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.tag{background:var(--accent-soft);color:var(--accent);padding:.2rem .7rem;border-radius:99px;font-size:.85rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.2rem}
+.card h4{margin:0 0 .3rem;font-size:1rem}
+.card p{margin:0;font-size:.93rem;color:var(--muted)}
+.item{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.when{color:var(--muted);font-size:.9rem}
+.item h4{margin:0;font-size:1.02rem}
+.item .sub{color:var(--muted);font-size:.93rem;margin:.1rem 0 0}
+.pub{padding:.9rem 0;border-bottom:1px solid var(--line)}
+.pub:last-child{border-bottom:0}
+.pub .t{font-weight:600}
+.pub .a{color:var(--muted);font-size:.93rem}
+.venue{display:inline-block;margin-top:.3rem;font-size:.85rem;color:var(--gold);font-weight:600}
+.me{color:var(--ink);font-weight:600}
+ul.plain{margin:0;padding-left:1.1rem}
+ul.plain li{margin:.35rem 0}
+.honor{display:grid;grid-template-columns:3.2rem 1fr;gap:.6rem;padding:.55rem 0}
+.honor .y{color:var(--gold);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
+footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.9rem}
+@media (max-width:600px){.item{grid-template-columns:1fr;gap:.1rem}.hero{padding-top:3rem}}
+</style>
 </head>
 <body>
 
-  <header>
-    <h1>S Aarthi</h1>
-    <p>Welcome to my personal portfolio website!</p>
-  </header>
+<nav><div class="wrap">
+  <b>S Aarthi</b>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#challenges">Challenges</a></li>
+    <li><a href="#honors">Honors</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
 
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>
-        I am a passionate PhD scholar in the Data Science and Engineering Department at IISER Bhopal. I am currently working in Audio Deepfake Generation and Detection.
-      </p>
-    </section>
+<header class="hero"><div class="wrap">
+  <h1>S Aarthi</h1>
+  <p class="role">PhD Scholar in Data Science and Engineering at <strong>IISER Bhopal</strong>, working on audio deepfake generation and detection and on trustworthy AI for synthetic speech.</p>
+  <div class="wave" id="wave" aria-hidden="true"></div>
+  <div class="links">
+    <a class="btn primary" href="Aarthi_Resume.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 0h5.5L14 4.5V14a2 2 0 01-2 2H4a2 2 0 01-2-2V2a2 2 0 012-2zm5 1v4h4zM5 8v1h6V8zm0 2.5v1h6v-1z"/></svg>View CV</a>
+    <a class="btn" href="mailto:saarthi24@iiserb.ac.in"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v.5L8 9 0 4.5zm0 1.7V12a2 2 0 002 2h12a2 2 0 002-2V5.7L8 10.3z"/></svg>Email</a>
+    <a class="btn" href="https://github.com/saarthi25" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
+  </div>
+</div></header>
 
-    <section>
-      <h2>Publications</h2>
-      <p>
-        1. Aarthi, S., & Agarwal, A. Unmasking the Audio Illusion: A Survey on Spoofing and Deepfake Detection. In 2025 IEEE International Joint Conference on Biometrics (IJCB), 1–11. <br>
-        2. Yeole, G. S., Aarthi, S., Srivastav, S., & Agarwal, A. (2025, May). Family Resemblance or Fraud? Face Morphing Attacks on Kinship Verification. In 2025 IEEE 19th International Conference on Automatic Face and Gesture Recognition (FG) (pp. 1-6). IEEE.
-      </p>
-    </section>
+<main class="wrap">
 
-    <section>
-      <h2>Resume</h2>
-      <p>Click below to view or download my comprehensive curriculum vitae:</p>
-      <a href="Aarthi_Resume (5).pdf" target="_blank" class="resume-btn">📄 View / Download CV</a>
-    </section>
+<section id="about">
+  <h2>👩‍🎓 About</h2>
+  <p>I am a PhD scholar at the Trustworthy BiometraVision Lab, Department of Data Science and Engineering, IISER Bhopal, supervised by <a href="#contact">Dr. Akshay Agarwal</a>. My research asks how AI can build trust in a world of synthetic audio: whether it can understand harmful intent in multilingual synthetic speech, and whether it can verify authenticity in audio-visual media.</p>
+  <div class="thesis"><small>🎓 PhD thesis</small><b>Trustworthy AI for the Misuse of Synthetic Audio: From Hate Speech to Audio-Visual Deepfakes</b></div>
+  <p>Before my PhD, I built production GenAI systems at Tata Consultancy Services. I hold an MSc in Mathematics (Data Science) and a BSc, both from Christ (Deemed to be University), where I was a first-rank holder. My PhD is supported by the DST-INSPIRE Fellowship.</p>
+  <div class="interests">
+    <span class="tag">Audio deepfake detection</span><span class="tag">Trustworthy and fair AI</span><span class="tag">Multilingual hate speech</span><span class="tag">Self-supervised speech models</span><span class="tag">Audio-language model safety</span><span class="tag">Multimodal AI</span>
+  </div>
+</section>
 
-    <section>
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:youremail@example.com">saarthi24@iiserb.ac.in</a></p>
-      <p>GitHub: <a href="https://github.com/saarthi25">github.com/saarthi25</a></p>
-    </section>
-  </main>
+<section id="publications">
+  <h2>📚 Publications</h2>
 
-  <footer>
-    &copy; 2025 S Aarthi. All rights reserved.
-  </footer>
+  <h3>2026</h3>
+  <div class="pub"><div class="t">Does Reality Matter? A Reality-Aware Audio SceneFake Dataset</div><div class="a">J. Sinha, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 IEEE IJCB 2026, Rome, Italy</span></div>
+  <div class="pub"><div class="t">Tap, Scan, Exploit: The Hidden Vulnerabilities of Everyday QR Codes</div><div class="a">A. Kumar, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 CVPR 2026, Findings Track</span></div>
+  <div class="pub"><div class="t">The Explainability Paradox: How Audio Language Models Detect Content, Not Deepfakes</div><div class="a"><span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 AAAI 2026 Workshop, Empowering Global South AI</span></div>
+  <div class="pub"><div class="t">Beyond Perfect Scans: Understanding and Classifying QR Code Corruptions in Real-World Conditions</div><div class="a">A. Kumar, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 AAAI 2026 Workshop, Empowering Global South AI</span></div>
+  <div class="pub"><div class="t">Rethinking Synthetic Mixing for Real-World Scenefake Detection</div><div class="a">J. Sinha, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 NeurIPS 2026 WiML Workshop</span></div>
+  <div class="pub"><div class="t">Observation-Guided Training for Occupational Lung Disease Classification</div><div class="a">Nandhana K S, <span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 NeurIPS 2026 WiML Workshop</span></div>
 
+  <h3>2025 and earlier</h3>
+  <div class="pub"><div class="t">Unmasking the Audio Illusion: A Survey on Spoofing and Deepfake Detection</div><div class="a"><span class="me">S Aarthi</span>, A. Agarwal</div><span class="venue">📄 IEEE IJCB 2025, Osaka, Japan</span></div>
+  <div class="pub"><div class="t">Family Resemblance or Fraud? Face Morphing Attacks on Kinship Verification</div><div class="a">G. S. Yeole, <span class="me">S Aarthi</span>, S. Srivastav, A. Agarwal</div><span class="venue">📄 IEEE FG 2025, pp. 1–6</span></div>
+  <div class="pub"><div class="t">An Intelligent Model for Post COVID Hearing Loss</div><div class="a">R. C. Poonia, <span class="me">S Aarthi</span>, D. Samanta</div><span class="venue">📄 ISDA 2023, Springer, pp. 39–46</span></div>
+</section>
+
+<section id="challenges">
+  <h2>🏁 Challenges and benchmarks</h2>
+  <div class="grid">
+    <div class="card"><h4>🎥 AV-Deepfake1M++ Challenge 2025: Top 10</h4><p>Team TrueSight. A dual-stream pipeline pairing a motion-magnified Multiscale Vision Transformer (MAE v2 initialised) with self-supervised audio embeddings, fused for binary classification.</p></div>
+    <div class="card"><h4>🧠 Explainable Deepfake Detection (XDFD) 2026: Top 25</h4><p>Team GhostChamber. Used Qwen 2.5 (7B) to turn a CLIP-based detector's output into simple and technical natural-language explanations.</p></div>
+  </div>
+</section>
+
+<section id="honors">
+  <h2>🏆 Honors and recognition</h2>
+  <div class="honor"><span class="y">2026</span><span>Oral presentation at ConfAI, Responsible and Ethical AI Track, on "LALMs for Audio Deepfake Detection" (selected from 370+ submissions, under 6% acceptance)</span></div>
+  <div class="honor"><span class="y">2026</span><span>Selected participant, Doctoral Consortium, IDEA Conference, Jio Institute, Navi Mumbai</span></div>
+  <div class="honor"><span class="y">2026</span><span>1st Prize, Student Spotlights Competition, Engineer's Day, IISER Bhopal</span></div>
+  <div class="honor"><span class="y">2026</span><span>2nd Prize, Lightning Talk Competition, Summit on Democratizing AI, IISER Bhopal</span></div>
+  <div class="honor"><span class="y">2026</span><span>Best Teaching Assistant Award, Department of Data Science and Engineering, IISER Bhopal</span></div>
+  <div class="honor"><span class="y">2026</span><span>Institutional nomination, Thirukkural Payilvom Internship Programme, Kashi Tamil Sangamam</span></div>
+  <div class="honor"><span class="y">2025</span><span>Outstanding Reviewer Award, IEEE IJCB 2025 (one of 16 from 219 reviewers)</span></div>
+  <div class="honor"><span class="y">2025</span><span>IEEE Biometrics Council DEI Travel Grant to attend IJCB 2025, Osaka</span></div>
+  <div class="honor"><span class="y">2024</span><span>DST-INSPIRE Fellowship, Government of India, for PhD studies</span></div>
+  <div class="honor"><span class="y">2024</span><span>GATE (Data Science and AI) qualified, AIR 7448</span></div>
+  <div class="honor"><span class="y">2021</span><span>UGC University Rank Holder Scholarship for MSc</span></div>
+</section>
+
+<section id="experience">
+  <h2>💼 Experience and education</h2>
+  <div class="item"><div class="when">Aug 2024 – present</div><div><h4>PhD Scholar, IISER Bhopal</h4><p class="sub">Data Science and Engineering. Supervisor: Dr. Akshay Agarwal. CPI 9.67/10. Thesis: "Trustworthy AI for the Misuse of Synthetic Audio: From Hate Speech to Audio-Visual Deepfakes".</p></div></div>
+  <div class="item"><div class="when">2023 – 2024</div><div><h4>Assistant System Engineer, Tata Consultancy Services</h4><p class="sub">Python and prompt developer. Built production GenAI solutions for a MetLife proof of concept, including a custom LangChain QA agent, data migration tools and an Azure-based RAG chatbot. Co-presented GenAI bootcamps for stakeholders.</p></div></div>
+  <div class="item"><div class="when">Jun – Jul 2022</div><div><h4>Summer Intern, NITK Surathkal</h4><p class="sub">Machine Learning for Fluid Mechanics, under Dr. Vishwanath K.P.</p></div></div>
+  <div class="item"><div class="when">2021 – 2023</div><div><h4>MSc Mathematics (Data Science), Christ University</h4><p class="sub">84.20%, 1st rank holder.</p></div></div>
+  <div class="item"><div class="when">2018 – 2021</div><div><h4>BSc Physics, Chemistry, Mathematics, Christ University</h4><p class="sub">91.44%, 1st rank holder.</p></div></div>
+</section>
+
+<section id="teaching">
+  <h2>🧑‍🏫 Teaching, service and skills</h2>
+  <div class="cols">
+    <div>
+      <h3>📖 Teaching assistant, IISER Bhopal</h3>
+      <ul class="plain">
+        <li>Machine Learning (Sem 1, 2026–27)</li>
+        <li>Deep Learning Lab (Summer 2025–26)</li>
+        <li>Deep Learning (Sem 2, 2025–26)</li>
+        <li>Computer Vision (Sem 1, 2025–26 and 2024–25)</li>
+        <li>C Programming (Sem 2, 2024–25)</li>
+      </ul>
+      <h3>🔎 Reviewer</h3>
+      <p>ICLR, ICML Global South, IJCAI-ECAI Global South AI, AAAI EGSAI, NeurIPS WiML and Global South, BMVC Workshop RVSSE, IEEE IJCB, Transactions on Services Computing, Frontiers in AI.</p>
+    </div>
+    <div>
+      <h3>🛠️ Technical skills</h3>
+      <p><strong>Languages:</strong> Python, LaTeX<br><strong>Frameworks:</strong> PyTorch, Hugging Face Transformers, LangChain, Azure AI, scikit-learn<br><strong>Research:</strong> SSL speech models (WavLM, XLS-R, HuBERT), contrastive learning, multimodal AI, RAG, prompt engineering</p>
+      <h3>🗣️ Languages spoken</h3>
+      <p>English, Hindi, Tamil, Sanskrit</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>✉️ Contact</h2>
+  <p>I am open to research collaborations, internships and conversations about audio deepfakes, speech safety and trustworthy AI.</p>
+  <p>📍 Trustworthy BiometraVision Lab, Department of Data Science and Engineering<br>IISER Bhopal, Madhya Pradesh, India 462066</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:saarthi24@iiserb.ac.in"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v.5L8 9 0 4.5zm0 1.7V12a2 2 0 002 2h12a2 2 0 002-2V5.7L8 10.3z"/></svg>saarthi24@iiserb.ac.in</a>
+    <a class="btn" href="https://github.com/saarthi25" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>github.com/saarthi25</a>
+    <a class="btn" href="https://www.linkedin.com/in/aarthi-sankar" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.94 13.4V6.2H2.55v7.2zM3.75 5.2c.83 0 1.35-.55 1.35-1.24-.02-.7-.52-1.24-1.33-1.24s-1.35.54-1.35 1.24c0 .69.52 1.24 1.32 1.24zm4.9 8.2V9.38c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.85h2.4V9.27c0-2.2-1.18-3.23-2.75-3.23-1.27 0-1.83.7-2.14 1.19v.02h-.02l.02-.02V6.2H6.25c.03.68 0 7.2 0 7.2z"/></svg>LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">&copy; 2026 S Aarthi. Last updated November 2026.</div></footer>
+
+<script>
+(function(){var w=document.getElementById('wave'),n=48,h='';
+for(var i=0;i<n;i++){var t=i/(n-1),env=Math.sin(Math.PI*t);
+var v=.18+.82*env*Math.abs(Math.sin(i*.9)*.6+Math.sin(i*.37+1)*.4);
+h+='<i style="height:'+Math.round(v*100)+'%"></i>';}
+w.innerHTML=h;})();
+</script>
 </body>
 </html>
